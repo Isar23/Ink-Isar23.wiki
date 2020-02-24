@@ -1,0 +1,2 @@
+A)ÉG gerði logo með Bezier tool, Setti nafnið ofan á. Fyrir nafnið notaði ég Text og ungroup og notaði edit path by nodes. Sumir stafir eru með Filters.
+B)Ég notaði extension sem heitir box maker, svo copy af logo úr A og paste sett inn á box.
